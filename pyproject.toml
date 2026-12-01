@@ -34,11 +34,14 @@ tests-only = [
 tests = [
   "drms[tests-only]",
   "pytest>=8.4.0",
-  "pytest-astropy>=0.12.0",
-  "pytest-doctestplus>=1.4.0",
+  "pytest-arraydiff>=0.5",
   "pytest-cov>=6.1.0",
-  "pytest-xdist>=3.7.0",
+  "pytest-doctestplus>=1.4.0",
+  "pytest-filter-subpackage>=0.2.0",
+  "pytest-mock>=3.17",
+  "pytest-remotedata>=0.4.1",
   "pytest-run-parallel>=0.3.0",
+  "pytest-xdist>=3.7.0",
 ]
 docs = [
   "sphinx>=8.2.0",
